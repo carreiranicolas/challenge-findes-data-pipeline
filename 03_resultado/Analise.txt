@@ -1,0 +1,36 @@
+RESPOSTAS DAS ANALISES
+
+
+1 - O valor total dos investimentos é: R$  300700000.00
+
+2 - Os municípios que concentram maior volume de investimentos são:
+Município
+Aracruz                    53350000.0
+Serra                      47600000.0
+Linhares                   43800000.0
+São Mateus                 38700000.0
+Cachoeiro de Itapemirim    24300000.0
+Vitória                    21600000.0
+Anchieta                   21000000.0
+Vila Velha                 13650000.0
+Guarapari                  11750000.0
+Viana                      10550000.0
+Cariacica                   9550000.0
+Colatina                    3600000.0
+Fundão                      1250000.0
+Name: Investimento anunciado, dtype: float64
+
+3 - Não foi possível responder a esta pergunta: nenhuma das fontes coletadas disponibiliza o campo 'Empresa'.
+
+4 - Inconsistências identificadas na base bruta:
+        - Duplicatas: 2 registros (ex: INV-009 com status divergente entre páginas)
+        - Datas inválidas ou fora do intervalo mar-jun/2026: 0 registros
+        - Municípios não reconhecidos: 0 registros
+        - Valores não numéricos, não positivos ou outliers: 0 registros
+        - Campos obrigatórios ausentes: 0 registros
+
+ 5- Recomenda-se validação manual antes da publicação para:
+        - Registros com status 'Em análise' (aguardando confirmação oficial).
+        - A ausência do campo 'Empresa' em todas as fontes — recomenda-se avaliar
+        se essa informação pode ser obtida de outra fonte antes da publicação.
+

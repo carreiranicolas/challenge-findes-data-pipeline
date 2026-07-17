@@ -1,0 +1,33 @@
+ID,Data,Município,Setor,Investimento anunciado,Empregos previstos,Status,Fonte
+INV-001,02/03/2026,Vitória,Tecnologia da Informação,"R$ 8.500.000,00",85,Confirmado,pagina_1.html
+INV-002,05/03/2026,Serra,Alimentos,"R$ 12.000.000,00",120,Confirmado,pagina_1.html
+INV-003,07/03/2026,Vila Velha,Logística,"R$ 4.250.000,00",40,Em análise,pagina_1.html
+INV-004,10/03/2026,Linhares,Metalurgia,"R$ 18.700.000,00",150,Confirmado,pagina_1.html
+INV-005,11/03/2026,Cariacica,Serviços técnicos,"R$ 3.100.000,00",32,Confirmado,pagina_1.html
+INV-006,15/03/2026,Aracruz,Celulose e papel,"R$ 25.000.000,00",95,Confirmado,pagina_1.html
+INV-007,18/03/2026,Colatina,Confecções,"R$ 2.800.000,00",60,Suspenso,pagina_1.html
+INV-008,20/03/2026,São Mateus,Energia,"R$ 15.400.000,00",70,Confirmado,pagina_1.html
+INV-009,22/03/2026,Guarapari,Turismo,"R$ 6.000.000,00",110,Em análise,pagina_1.html
+INV-010,28/03/2026,Serra,Tecnologia da Informação,"R$ 9.300.000,00",90,Confirmado,pagina_1.html
+INV-011,01/04/2026,Viana,Logística,"R$ 7.600.000,00",55,Confirmado,pagina_2.html
+INV-012,03/04/2026,Vitória,Serviços técnicos,"R$ 5.200.000,00",45,Confirmado,pagina_2.html
+INV-013,07/04/2026,Linhares,Alimentos,"R$ 11.900.000,00",130,Confirmado,pagina_2.html
+INV-014,09/04/2026,Cachoeiro de Itapemirim,Rochas ornamentais,"R$ 14.350.000,00",105,Confirmado,pagina_2.html
+INV-015,11/04/2026,Anchieta,Mineração,"R$ 21.000.000,00",80,Em análise,pagina_2.html
+INV-016,14/04/2026,Aracruz,Logística,"R$ 8.750.000,00",65,Confirmado,pagina_2.html
+INV-017,17/04/2026,Serra,Metalurgia,"R$ 16.200.000,00",140,Confirmado,pagina_2.html
+INV-018,19/04/2026,Vila Velha,Comércio,"R$ 4.800.000,00",75,Confirmado,pagina_2.html
+INV-019,24/04/2026,Colatina,Tecnologia da Informação,"R$ 3.600.000,00",38,Confirmado,pagina_2.html
+INV-020,27/04/2026,São Mateus,Alimentos,"R$ 10.500.000,00",115,Confirmado,pagina_2.html
+INV-009,22/03/2026,Guarapari,Turismo,"R$ 6.000.000,00",110,Confirmado,pagina_2.html
+INV-021,02/05/2026,Vitória,Tecnologia da Informação,"R$ 7.900.000,00",72,Confirmado,pagina_3.html
+INV-022,05/05/2026,Cariacica,Logística,"R$ 6.450.000,00",58,Confirmado,pagina_3.html
+INV-023,08/05/2026,Linhares,Energia,"R$ 13.200.000,00",64,Em análise,pagina_3.html
+INV-024,10/05/2026,Cachoeiro de Itapemirim,Rochas ornamentais,"R$ 9.950.000,00",88,Confirmado,pagina_3.html
+INV-025,14/05/2026,Viana,Serviços técnicos,"R$ 2.950.000,00",28,Confirmado,pagina_3.html
+INV-026,18/05/2026,Aracruz,Celulose e papel,"R$ 19.600.000,00",82,Confirmado,pagina_3.html
+INV-027,21/05/2026,Guarapari,Turismo,"R$ 5.750.000,00",96,Confirmado,pagina_3.html
+INV-028,24/05/2026,Serra,Tecnologia da Informação,"R$ 10.100.000,00",101,Confirmado,pagina_3.html
+INV-029,28/05/2026,São Mateus,Energia,"R$ 12.800.000,00",,Confirmado,pagina_3.html
+INV-030,31/05/2026,Vila Velha,Comércio,"R$ 4.600.000,00",68,Confirmado,pagina_3.html
+INV-031,03/06/2026,Fundão,Logística,"R$ 1.250.000,0",18,Confirmado,pagina_3.html
