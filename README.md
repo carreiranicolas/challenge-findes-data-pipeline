@@ -11,7 +11,6 @@ project-web-scraping-pipeline/
 ├── 01_codigo/          # Scripts do pipeline (coleta, verificação, tratamento e análise)
 ├── 02_dados/            # Base bruta extraída e base final tratada
 ├── 03_resultados/        # Arquivo com as respostas das análises
-├── 04_nota_executiva/     # Relatório técnico em Word
 ├── requirements.txt        # Dependências do projeto
 └── README.md
 ```
@@ -22,7 +21,7 @@ project-web-scraping-pipeline/
 
 1. Clone o repositório:
 ```bash
-   git clone https://github.com/<seu-usuario>/project-web-scraping-pipeline.git
+   git clone https://github.com/carreiranicolas/project-scraping-pipeline.git
    cd project-web-scraping-pipeline
 ```
 
@@ -55,8 +54,3 @@ project-web-scraping-pipeline/
 - BeautifulSoup 4.15.0
 - Pandas 3.0.3
 
----
-
-## Documentação complementar
-
-Critérios de tratamento de dados, inconsistências encontradas e recomendações estão detalhados em `04_nota_executiva/`.

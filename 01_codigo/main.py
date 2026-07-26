@@ -10,40 +10,54 @@ from validator import (
 )
 from processor import tratar_base
 
-DATA_DIR = BASE_URL / '02_dados'
-CAMINHO_CSV_MUNICIPIOS = BASE_URL / 'municipios_regioes.csv'  
+DATA_DIR = BASE_URL / '02_dados' # Path para salvar as bases de dados
+CAMINHO_CSV_MUNICIPIOS = BASE_URL / 'municipios_regioes.csv' # Path do arquivo de municipios que é
+# usado de suporte
 
 if __name__ == '__main__':
-    
+
+    # Primeiro coleta os dados das páginas .html e salva a base bruta em 02_dados
     base_bruta = coletar_todas_as_paginas()
     base_bruta.to_csv(DATA_DIR / 'base_bruta.csv', index=False)
 
+    # Cria um dataframe com as situações abaixo
     duplicatas = identificar_duplicatas(base_bruta)
     datas_invalidas = identificar_datas_invalidas(base_bruta)
     municipios_invalidos = identificar_municipios_invalidos(base_bruta, CAMINHO_CSV_MUNICIPIOS)
     valores_invalidos = identificar_valores_invalidos(base_bruta)
     campos_ausentes = identificar_campos_obrigatorios_ausentes(base_bruta, ['Município', 'Data', 'Investimento anunciado'])
 
-    # salvar esse diagnóstico em algum lugar (03_resultados?) antes de seguir
 
-    # 3. Tratamento
+    # Realiza o tratamento
     base_tratada, base_exclusoes = tratar_base(base_bruta, CAMINHO_CSV_MUNICIPIOS)
+
+    # Salva a base tratada e a base com as exclusões em 02_dados
     base_tratada.to_csv(DATA_DIR / 'base_tratada.csv', index=False)
     base_exclusoes.to_csv(DATA_DIR / 'base_exclusoes.csv', index=False)
 
-    # 5. Análises (as 5 perguntas) - próxima etapa
+    # Cria um .txt com as análises  na base (as 5 perguntas) 
 
     with open(BASE_URL / '03_resultado' / 'Analise.txt', 'w+', encoding='utf-8') as analise:
+
+        '''
+        Aqui é criado na pasta 03_resultado um arquivo .txt com as análises feitas na
+        base de dados que foi coletada e tratada
+        
+        '''
 
         analise.write('RESPOSTAS DAS ANALISES\n\n\n')
 
 
         resposta_1 = ('1 - O valor total dos investimentos é:')
 
-        mascara = ~base_tratada['excluir_dos_totais']
-        base_filtrada = base_tratada[mascara]
+        mascara = ~base_tratada['excluir_dos_totais'] # Aqui, se for Status 'suspenso', o valor
+        # é True em excluir_dos_totais, então negamos a coluna excluir_dos_totais, para filtrar
+        # em seguida, só aquilo que não tem o Status 'suspenso'
+       
+        base_filtrada = base_tratada[mascara] 
 
-        val_total_investimento = base_filtrada['Investimento anunciado'].sum()
+        val_total_investimento = base_filtrada['Investimento anunciado'].sum() # Agrega o valor
+        # total do investimento
 
         analise.write(f'{resposta_1} R$ {val_total_investimento: .2f}\n\n')
 
@@ -55,8 +69,8 @@ if __name__ == '__main__':
             base_filtrada
             .groupby('Município')['Investimento anunciado']
             .sum()
-            .sort_values(ascending=False)
-        )
+            .sort_values(ascending=False) 
+        ) # Faz um group by por Municipio da quantidade total de investimento anunciado
 
         analise.write(
             f'{resposta_2}\n{resposta_2_dados}\n\n'
